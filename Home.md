@@ -12,4 +12,5 @@
 
 #### Android Studio をインストールする
 >https://developer.android.com/studio/
+
 インストールタイプを聞かれたら"Custom"を選択する。
