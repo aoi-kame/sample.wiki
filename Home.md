@@ -4,3 +4,6 @@
 
 ### React Native Cli をインストールする
 ```npm install -g react-native-cli```
+
+### Android Studio をインストールする
+>https://developer.android.com/studio/
