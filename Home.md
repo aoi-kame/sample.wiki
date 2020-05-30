@@ -1,4 +1,4 @@
-## React Native の環境構築
+## React Native 環境構築 for Windows
 ### Node.js をインストールする
 >https://nodejs.org/ja/download/
 
