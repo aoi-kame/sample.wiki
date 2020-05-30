@@ -1,4 +1,6 @@
 ## React Native の環境構築
----
+### Node.js をインストールする
+>https://nodejs.org/ja/download/
+
 ### React Native Cli をインストールする
 ```npm install -g react-native-cli```
