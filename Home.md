@@ -69,6 +69,6 @@ https://apps.apple.com/us/app/expo-client/id982107779
 
 <br>
 
-④インストールしたExpoClientのアプリで開き、ビルドがかかる。終わったら画面に初期表示がうつっているはず！
+④インストールしたExpoClientのアプリで開くと、初期画面がうつっているはず！
 
 <br>
