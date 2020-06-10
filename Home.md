@@ -15,18 +15,17 @@ https://nodejs.org/ja/download/
 ```node -v```
 
 
-②ExpoCLIをインストールする
 
-下記コマンドを実行する。
+②ExpoCLIをインストールする
 
 ```npm install -g expo-cli```
 
 
 ③プロジェクトをつくる。
 
-下記コマンドを実行する。"AwesomeProject"は任意のプロジェクト名。
+```expo init AwesomeProject```　"AwesomeProject"は任意のプロジェクト名。
 
-```expo init AwesomeProject```
+
 
 ### Expoにアカウント登録、アプリインストール
 
