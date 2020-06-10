@@ -3,29 +3,23 @@
 
 ◎まえおき
 
-今回の作業場所を作っておく。そこに移動しておく。
+今回の作業場所を作っておく。そこに移動しておく。<br>
 
-  
 ①Node.js をインストールする
 
 https://nodejs.org/ja/download/
 
 インストール後、以下コマンドでバージョンが表示されたらOK。
 
-```node -v```
-
-  
+```node -v``` <br>
 
 ②ExpoCLIをインストールする
 
-```npm install -g expo-cli```  
+```npm install -g expo-cli``` <br>
 
-  
 ③プロジェクトをつくる。
 
-```expo init AwesomeProject```　"AwesomeProject"は任意のプロジェクト名。  
-
-  
+```expo init AwesomeProject```　"AwesomeProject"は任意のプロジェクト名。 <br>
 
 ### Expoにアカウント登録、アプリインストール
 
