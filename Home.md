@@ -27,6 +27,8 @@ https://nodejs.org/ja/download/
 
 ```expo init AwesomeProject```　
 
+テンプレートを聞かれたら"blank"でいいかと。
+
 <br>
 
 ### Expoにアカウント登録、アプリインストール
