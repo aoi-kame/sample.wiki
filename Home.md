@@ -23,7 +23,9 @@ https://nodejs.org/ja/download/
 
 ③プロジェクトをつくる。
 
-```expo init AwesomeProject```　"AwesomeProject"は任意のプロジェクト名。
+"AwesomeProject"は任意のプロジェクト名。
+
+```expo init AwesomeProject```　
 
 <br>
 
