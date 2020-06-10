@@ -1,4 +1,4 @@
-## React Native 環境構築 for Windows
+## React Native 環境構築 for Windows ～実機確認まで～
 ### コマンドを使って事前準備
 
 ◎まえおき：今回の作業場所を作っておく。そこに移動しておく。
